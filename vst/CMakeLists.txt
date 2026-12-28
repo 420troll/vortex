@@ -9,3 +9,6 @@ target_sources(TROLLfxMorphLab PRIVATE PluginProcessor.cpp Entry.cpp "${CORE}/ad
 target_include_directories(TROLLfxMorphLab PRIVATE "${LEMUS_ROOT}" "${LEMUS_ROOT}/machines")
 target_compile_definitions(TROLLfxMorphLab PRIVATE JUCE_WEB_BROWSER=0 JUCE_USE_CURL=0 JUCE_VST3_CAN_REPLACE_VST2=0)
 target_link_libraries(TROLLfxMorphLab PRIVATE juce::juce_audio_processors juce::juce_recommended_config_flags)
+if(MSVC)
+  set_source_files_properties("${CORE}/adsp2105.cpp" PROPERTIES COMPILE_OPTIONS "/FI${CMAKE_CURRENT_SOURCE_DIR}/msvc_clz.h")
+endif()
