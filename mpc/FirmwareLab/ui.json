@@ -1,0 +1,38 @@
+{
+  "kit": "lime",
+  "qlinkGroups": "rows",
+  "pages": [
+    {
+      "name": "FIRMWARE",
+      "controls": [
+        {
+          "param": "Program",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Bank",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Pedal Jack",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Pedal Position",
+          "widget": "fader"
+        },
+        {
+          "param": "Input Pot",
+          "widget": "knob"
+        },
+        {
+          "param": "Output",
+          "widget": "fader"
+        }
+      ]
+    }
+  ]
+}

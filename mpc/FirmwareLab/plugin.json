@@ -1,0 +1,46 @@
+{
+  "name": "Firmware Lab",
+  "manufacturer": "TROLLfx",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "TFLX",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Firmware Lab",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Program"
+    },
+    {
+      "parameter": 2,
+      "label": "Bank"
+    },
+    {
+      "parameter": 4,
+      "label": "Pedal"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 3,
+      "label": "Jack"
+    },
+    {
+      "parameter": 5,
+      "label": "Input"
+    },
+    {
+      "parameter": 0,
+      "label": "Output"
+    }
+  ],
+  "file32": "VST/firmware-lab-arm32.so",
+  "file64": "VST/firmware-lab-arm64.so",
+  "description": "Firmware-driven Lemus ADSP-2105 adapter; external user ROM required.",
+  "author": "TROLLfx",
+  "license": "AGPL-3.0-or-later"
+}
