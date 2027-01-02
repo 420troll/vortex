@@ -1,0 +1,46 @@
+{
+  "name": "Morph Lab",
+  "manufacturer": "TROLLfx",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "TFEe",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Morph Lab",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Morph"
+    },
+    {
+      "parameter": 3,
+      "label": "Mix"
+    },
+    {
+      "parameter": 6,
+      "label": "Feedback"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 2,
+      "label": "Time"
+    },
+    {
+      "parameter": 7,
+      "label": "Size"
+    },
+    {
+      "parameter": 9,
+      "label": "Mod"
+    }
+  ],
+  "file32": "VST/morph-lab-arm32.so",
+  "file64": "VST/morph-lab-arm64.so",
+  "description": "Original four-line shared-history morphing effect.",
+  "author": "TROLLfx",
+  "license": "MIT"
+}

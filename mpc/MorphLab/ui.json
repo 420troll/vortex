@@ -1,0 +1,90 @@
+{
+  "kit": "lime",
+  "qlinkGroups": "rows",
+  "pages": [
+    {
+      "name": "MORPH",
+      "controls": [
+        {
+          "param": "Morph",
+          "widget": "fader"
+        },
+        {
+          "param": "Morph Time",
+          "widget": "knob"
+        },
+        {
+          "param": "Mix",
+          "widget": "fader"
+        },
+        {
+          "param": "Output",
+          "widget": "fader"
+        },
+        {
+          "param": "Scene A",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Scene B",
+          "widget": "knob",
+          "overlay": "menu"
+        },
+        {
+          "param": "Feedback",
+          "widget": "knob"
+        },
+        {
+          "param": "Size",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "NETWORK",
+      "controls": [
+        {
+          "param": "Line 1",
+          "widget": "knob"
+        },
+        {
+          "param": "Line 2",
+          "widget": "knob"
+        },
+        {
+          "param": "Line 3",
+          "widget": "knob"
+        },
+        {
+          "param": "Line 4",
+          "widget": "knob"
+        },
+        {
+          "param": "Damping",
+          "widget": "knob"
+        },
+        {
+          "param": "Crossfeed",
+          "widget": "knob"
+        },
+        {
+          "param": "Diffusion",
+          "widget": "knob"
+        },
+        {
+          "param": "Width",
+          "widget": "knob"
+        },
+        {
+          "param": "Mod Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "Mod Depth",
+          "widget": "knob"
+        }
+      ]
+    }
+  ]
+}
