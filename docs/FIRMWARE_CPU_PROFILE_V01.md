@@ -1,0 +1,9 @@
+# Firmware CPU cost split (2027-01-02)
+Reused locally compiled Lemus 0.1.2 C++ core objects from earlier pinned reference build (not the Windows Zig VST). WSL g++ -O2 C++17 probe linked adsp2105.o, board.o, unit.o, adsp21xx_dasm.o. Same pair selection through detents, fresh instances, 5 seconds deterministic input, best of two runs; codec board accepts integer noise vs Unit receives float noise at 44.1 kHz with modeled conversion, sleep disabled. Timing relative to wall-clock audio duration; approximate comparison, not measured exclusive profile or ARM benchmark.
+| Pair A | Board only % | Full Unit % | Board / Unit |
+|---|---:|---:|---:|
+|1|11.32|14.34|79%|
+|9|9.80|16.09|61%|
+|16|10.94|14.91|73%|
+Both paths execute about 9.15M ADSP instructions/sec. Original clock 10M cycles/sec, 320 clocks/stereo codec frame. Native Windows VST's earlier timing 22.84% mean/45.89% worst is a separate build, platform path and workload. Do not extrapolate ARM CPU from either.
+Hot path code: every opcode fetch/loop bookkeeping, execute_op switch on high opcode byte, arithmetic/register/memory timing, timer and SPORT. Unit uses four polyphase resamplers per channel, 125kHz analog rate, gain/attenuation pow and input noise sqrt, eight resamplers total. First optimize interpreter via native profiling, predecode and PM-write cache validation, ARM-specific codegen/LTO test; only then consider threaded dispatch/translated basic blocks with invalidation for self-modifying program memory and cycle-exact event boundaries. Optimize resampler and finite gain lookups independently; test fixed-point/numeric equivalence (no blanket fast-math). No change to ROM, clock rate or effect algorithms. No device writes. User's ROM external.
