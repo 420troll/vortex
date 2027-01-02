@@ -1,0 +1,680 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-02",
+  "reference_commit": "60d0c5c8114b4fd6bf36fffa73fc5350adb0fd76",
+  "source": "tools/firmware_trace/trace_v012.py",
+  "codec_rate_hz": 31250,
+  "settle_frames": 93750,
+  "observed_frames": 46875,
+  "window_frames": 3125,
+  "stimulus": "deterministic mono noise duplicated L/R",
+  "conditions": [
+    "no-action control",
+    "A/B switch held 4688 frames",
+    "A/B trace disabled for audio hash comparison"
+  ],
+  "results": [
+    {
+      "preset": 1,
+      "control": {
+        "pm_write": {
+          "total": 335242,
+          "peak_100ms": 22406,
+          "sites": 28,
+          "top_pc_counts": [
+            [
+              775,
+              30350
+            ],
+            [
+              244,
+              23438
+            ],
+            [
+              245,
+              23438
+            ],
+            [
+              260,
+              23438
+            ],
+            [
+              261,
+              23438
+            ]
+          ]
+        },
+        "dm_write": {
+          "total": 2378963,
+          "peak_100ms": 158618,
+          "sites": 518,
+          "top_pc_counts": [
+            [
+              236,
+              76902
+            ],
+            [
+              232,
+              47827
+            ],
+            [
+              34,
+              46875
+            ],
+            [
+              39,
+              46875
+            ],
+            [
+              44,
+              46875
+            ]
+          ]
+        },
+        "dram_read": {
+          "total": 562500,
+          "peak_100ms": 37500,
+          "sites": 12,
+          "top_pc_counts": [
+            [
+              147,
+              46875
+            ],
+            [
+              151,
+              46875
+            ],
+            [
+              165,
+              46875
+            ],
+            [
+              169,
+              46875
+            ],
+            [
+              186,
+              46875
+            ]
+          ]
+        },
+        "dram_write": {
+          "total": 187500,
+          "peak_100ms": 12500,
+          "sites": 4,
+          "top_pc_counts": [
+            [
+              138,
+              46875
+            ],
+            [
+              177,
+              46875
+            ],
+            [
+              216,
+              46875
+            ],
+            [
+              228,
+              46875
+            ]
+          ]
+        }
+      },
+      "morph": {
+        "pm_write": {
+          "total": 334969,
+          "peak_100ms": 22388,
+          "sites": 28,
+          "top_pc_counts": [
+            [
+              775,
+              29500
+            ],
+            [
+              244,
+              23438
+            ],
+            [
+              245,
+              23438
+            ],
+            [
+              260,
+              23438
+            ],
+            [
+              261,
+              23438
+            ]
+          ]
+        },
+        "dm_write": {
+          "total": 2378631,
+          "peak_100ms": 158607,
+          "sites": 530,
+          "top_pc_counts": [
+            [
+              236,
+              76478
+            ],
+            [
+              232,
+              47916
+            ],
+            [
+              34,
+              46875
+            ],
+            [
+              39,
+              46875
+            ],
+            [
+              44,
+              46875
+            ]
+          ]
+        },
+        "dram_read": {
+          "total": 562505,
+          "peak_100ms": 37502,
+          "sites": 13,
+          "top_pc_counts": [
+            [
+              147,
+              46875
+            ],
+            [
+              151,
+              46875
+            ],
+            [
+              165,
+              46875
+            ],
+            [
+              169,
+              46875
+            ],
+            [
+              186,
+              46875
+            ]
+          ]
+        },
+        "dram_write": {
+          "total": 187500,
+          "peak_100ms": 12500,
+          "sites": 4,
+          "top_pc_counts": [
+            [
+              138,
+              46875
+            ],
+            [
+              177,
+              46875
+            ],
+            [
+              216,
+              46875
+            ],
+            [
+              228,
+              46875
+            ]
+          ]
+        }
+      },
+      "bank_control": 0,
+      "bank_morph": 1,
+      "trace_on_off_audio_hash_match": true
+    },
+    {
+      "preset": 9,
+      "control": {
+        "pm_write": {
+          "total": 311010,
+          "peak_100ms": 20795,
+          "sites": 30,
+          "top_pc_counts": [
+            [
+              775,
+              30400
+            ],
+            [
+              337,
+              23438
+            ],
+            [
+              340,
+              23438
+            ],
+            [
+              345,
+              23438
+            ],
+            [
+              347,
+              23438
+            ]
+          ]
+        },
+        "dm_write": {
+          "total": 2332719,
+          "peak_100ms": 155529,
+          "sites": 514,
+          "top_pc_counts": [
+            [
+              236,
+              76904
+            ],
+            [
+              93,
+              49796
+            ],
+            [
+              232,
+              47849
+            ],
+            [
+              35,
+              46875
+            ],
+            [
+              41,
+              46875
+            ]
+          ]
+        },
+        "dram_read": {
+          "total": 562500,
+          "peak_100ms": 37500,
+          "sites": 12,
+          "top_pc_counts": [
+            [
+              147,
+              46875
+            ],
+            [
+              151,
+              46875
+            ],
+            [
+              165,
+              46875
+            ],
+            [
+              169,
+              46875
+            ],
+            [
+              186,
+              46875
+            ]
+          ]
+        },
+        "dram_write": {
+          "total": 187500,
+          "peak_100ms": 12500,
+          "sites": 4,
+          "top_pc_counts": [
+            [
+              138,
+              46875
+            ],
+            [
+              177,
+              46875
+            ],
+            [
+              216,
+              46875
+            ],
+            [
+              228,
+              46875
+            ]
+          ]
+        }
+      },
+      "morph": {
+        "pm_write": {
+          "total": 310709,
+          "peak_100ms": 20794,
+          "sites": 30,
+          "top_pc_counts": [
+            [
+              775,
+              29500
+            ],
+            [
+              337,
+              23438
+            ],
+            [
+              340,
+              23438
+            ],
+            [
+              345,
+              23438
+            ],
+            [
+              347,
+              23438
+            ]
+          ]
+        },
+        "dm_write": {
+          "total": 2332384,
+          "peak_100ms": 155530,
+          "sites": 522,
+          "top_pc_counts": [
+            [
+              236,
+              76516
+            ],
+            [
+              93,
+              49799
+            ],
+            [
+              232,
+              47886
+            ],
+            [
+              35,
+              46875
+            ],
+            [
+              41,
+              46875
+            ]
+          ]
+        },
+        "dram_read": {
+          "total": 562505,
+          "peak_100ms": 37502,
+          "sites": 13,
+          "top_pc_counts": [
+            [
+              147,
+              46875
+            ],
+            [
+              151,
+              46875
+            ],
+            [
+              165,
+              46875
+            ],
+            [
+              169,
+              46875
+            ],
+            [
+              186,
+              46875
+            ]
+          ]
+        },
+        "dram_write": {
+          "total": 187500,
+          "peak_100ms": 12500,
+          "sites": 4,
+          "top_pc_counts": [
+            [
+              138,
+              46875
+            ],
+            [
+              177,
+              46875
+            ],
+            [
+              216,
+              46875
+            ],
+            [
+              228,
+              46875
+            ]
+          ]
+        }
+      },
+      "bank_control": 0,
+      "bank_morph": 1,
+      "trace_on_off_audio_hash_match": true
+    },
+    {
+      "preset": 16,
+      "control": {
+        "pm_write": {
+          "total": 381019,
+          "peak_100ms": 25467,
+          "sites": 28,
+          "top_pc_counts": [
+            [
+              775,
+              30400
+            ],
+            [
+              337,
+              23438
+            ],
+            [
+              340,
+              23438
+            ],
+            [
+              345,
+              23438
+            ],
+            [
+              347,
+              23438
+            ]
+          ]
+        },
+        "dm_write": {
+          "total": 2379612,
+          "peak_100ms": 158659,
+          "sites": 515,
+          "top_pc_counts": [
+            [
+              236,
+              76858
+            ],
+            [
+              93,
+              49816
+            ],
+            [
+              232,
+              47855
+            ],
+            [
+              35,
+              46875
+            ],
+            [
+              41,
+              46875
+            ]
+          ]
+        },
+        "dram_read": {
+          "total": 562500,
+          "peak_100ms": 37500,
+          "sites": 12,
+          "top_pc_counts": [
+            [
+              147,
+              46875
+            ],
+            [
+              151,
+              46875
+            ],
+            [
+              165,
+              46875
+            ],
+            [
+              169,
+              46875
+            ],
+            [
+              186,
+              46875
+            ]
+          ]
+        },
+        "dram_write": {
+          "total": 187500,
+          "peak_100ms": 12500,
+          "sites": 4,
+          "top_pc_counts": [
+            [
+              138,
+              46875
+            ],
+            [
+              177,
+              46875
+            ],
+            [
+              216,
+              46875
+            ],
+            [
+              228,
+              46875
+            ]
+          ]
+        }
+      },
+      "morph": {
+        "pm_write": {
+          "total": 380725,
+          "peak_100ms": 25441,
+          "sites": 28,
+          "top_pc_counts": [
+            [
+              775,
+              29500
+            ],
+            [
+              337,
+              23438
+            ],
+            [
+              340,
+              23438
+            ],
+            [
+              345,
+              23438
+            ],
+            [
+              347,
+              23438
+            ]
+          ]
+        },
+        "dm_write": {
+          "total": 2379267,
+          "peak_100ms": 158659,
+          "sites": 523,
+          "top_pc_counts": [
+            [
+              236,
+              76536
+            ],
+            [
+              93,
+              49767
+            ],
+            [
+              232,
+              47884
+            ],
+            [
+              35,
+              46875
+            ],
+            [
+              41,
+              46875
+            ]
+          ]
+        },
+        "dram_read": {
+          "total": 562505,
+          "peak_100ms": 37502,
+          "sites": 13,
+          "top_pc_counts": [
+            [
+              147,
+              46875
+            ],
+            [
+              151,
+              46875
+            ],
+            [
+              165,
+              46875
+            ],
+            [
+              169,
+              46875
+            ],
+            [
+              186,
+              46875
+            ]
+          ]
+        },
+        "dram_write": {
+          "total": 187500,
+          "peak_100ms": 12500,
+          "sites": 4,
+          "top_pc_counts": [
+            [
+              138,
+              46875
+            ],
+            [
+              177,
+              46875
+            ],
+            [
+              216,
+              46875
+            ],
+            [
+              228,
+              46875
+            ]
+          ]
+        }
+      },
+      "bank_control": 0,
+      "bank_morph": 1,
+      "trace_on_off_audio_hash_match": true
+    }
+  ],
+  "limitations": [
+    "instrumented binary on/off hash check only",
+    "last-PC may be stale for SPORT autobuffer writes",
+    "aggregate access counts do not identify effect routing or independent delay lines",
+    "boot assignments bypass hooks",
+    "not real-time",
+    "no hardware waveform comparison"
+  ]
+}
